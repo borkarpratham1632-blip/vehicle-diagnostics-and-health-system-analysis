@@ -1,4 +1,13 @@
+# Automobile Engineering – Technical Assessment
 
+| Field            | Details                          |
+|------------------|----------------------------------|
+| **Full Name**    | Pratham Yadav Borkar                   |
+| **Email ID**     |borkarpratham1632@gmail.com       |
+| **College Name** | Nitte Meenakshi Institute of technology    |
+| **Skill Track**  | Automobile Engineering → Python  |
+
+---
 
 ## Project Overview
 
