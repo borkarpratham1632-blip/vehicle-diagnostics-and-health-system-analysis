@@ -1,13 +1,4 @@
-# Automobile Engineering – Technical Assessment
 
-| Field            | Details                          |
-|------------------|----------------------------------|
-| **Full Name**    | [Your Full Name]                 |
-| **Email ID**     | [your.email@example.com]         |
-| **College Name** | [Your College Name]              |
-| **Skill Track**  | Automobile Engineering → Python  |
-
----
 
 ## Project Overview
 
